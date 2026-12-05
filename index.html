@@ -3,8 +3,9 @@
   무료 사주 테스트 페이지 · 단일 HTML 파일 (외부 라이브러리/폰트/이미지 없음)
   · 사용법: 파일을 더블클릭하거나 휴대폰 브라우저로 열면 바로 동작합니다.
   · 운영 시 바꿀 곳
-    1) 문의/신청 링크 : 아래 '문의 / 신청 CTA' 카드의 href="#" 두 곳을 실제 주소로 교체
-    2) 잠금 해제   : #unlockBtn 클릭 핸들러 안에서 결제(또는 결제 확인) 후 applyUnlock() 호출
+    1) 신청 링크   : 카카오톡 오픈채팅 https://open.kakao.com/o/sJF0K2Zi (잠금 카드 + 하단 CTA)
+    2) 심층 리포트 : 오픈채팅으로 테마·생년월일시를 받은 뒤 1:1로 풀이지를 보내 드립니다
+                    (결제 연동을 붙이려면 applyUnlock() 을 결제 확인 뒤에 호출)
     3) 가격 문구   : .price-row 의 정가/판매가 텍스트
   · 만세력 계산 기준
     - 일주: 60갑자, 기준일 2000-01-01 = 무오(戊午)일 (JDN + 49 mod 60)
@@ -310,19 +311,11 @@
     appearance:none;border:0;cursor:pointer;font:inherit;font-size:14px;font-weight:800;color:#241a06;
     background:linear-gradient(180deg,#f6e0ac,#d9b45b 62%,#c49b3c);
     padding:13px 22px;border-radius:12px;
+    display:inline-block;text-decoration:none;text-align:center;line-height:1.3;
     box-shadow:0 12px 26px -16px rgba(217,180,91,.95), inset 0 1px 0 rgba(255,255,255,.5);
   }
   .unlock-btn:active{transform:translateY(1px);}
-  .lock-note{font-size:11px;color:#7e7565;margin:10px 0 0;}
-
-  /* 테스트 모드 안내 */
-  .test-banner{
-    display:none;margin-top:16px;border-radius:14px;padding:12px 14px;
-    border:1px dashed rgba(217,180,91,.45);background:rgba(217,180,91,.09);
-    font-size:12.5px;color:var(--gold-2);line-height:1.62;
-  }
-  .test-banner.show{display:block;animation:fade .4s ease both;}
-  .test-banner b{font-weight:800;}
+  .lock-note{font-size:11px;color:#7e7565;margin:10px 0 0;line-height:1.7;}
 
   /* 심층 리포트 */
   .deep{display:none;margin-top:16px;}
@@ -435,7 +428,7 @@
 
     <div class="field">
       <label for="birthInput">생년월일 <span style="color:#7e7565;font-weight:500">(양력)</span></label>
-      <input id="birthInput" type="date" min="1900-01-01" max="2026-11-20" inputmode="numeric">
+      <input id="birthInput" type="date" min="1900-01-01" max="2026-12-31" inputmode="numeric">
       <p class="hint">음력 생일이면 양력으로 바꾼 날짜를 넣어 주세요.</p>
     </div>
 
@@ -507,13 +500,9 @@
           <span class="old">정가 39,000원</span>
           <span class="now">9,900원</span>
         </div>
-        <button class="unlock-btn" id="unlockBtn">테스트 모드로 전체 풀이 열어보기</button>
-        <p class="lock-note">※ 테스트 페이지입니다. 실제 결제는 이루어지지 않습니다.</p>
+        <a class="unlock-btn" href="https://open.kakao.com/o/sJF0K2Zi" target="_blank" rel="noopener noreferrer">카카오톡 오픈채팅으로 신청하기</a>
+        <p class="lock-note">오픈채팅에서 테마·생년월일시를 보내 주시면<br>1:1 맞춤 심층 리포트를 안내해 드립니다.</p>
       </div>
-    </div>
-
-    <div class="test-banner" id="testBanner">
-      <b>테스트 모드</b> — 결제 없이 심층 리포트 예시를 열었습니다. 실제 운영 시에는 이 자리에 결제 완료 후 리포트가 열리도록 연결하면 됩니다.
     </div>
 
     <!-- 심층 리포트 -->
@@ -539,11 +528,8 @@
     <div class="cta-block">
       <div class="card">
         <p class="cta-lead" id="ctaLead">더 깊은 풀이가 필요하시면 아래로 문의해 주세요.<br>대운·세운, 배우자상, 직업 적성까지 이어서 봐 드립니다.</p>
-        <!-- ▼▼ 운영 시 실제 링크를 넣는 자리입니다 (data-link-slot="openchat" / "store") ▼▼ -->
-        <a class="cta-btn" href="#" data-link-slot="openchat">카카오톡 오픈채팅으로 문의하기</a>
-        <a class="cta-btn ghost" href="#" data-link-slot="store">스마트스토어에서 신청하기</a>
-        <!-- ▲▲ 위 두 href="#" 를 실제 주소로 바꾸면 바로 운영용이 됩니다 ▲▲ -->
-        <p class="cta-note">평일 10:00 ~ 20:00 상담 · 결제 후 카카오톡으로 풀이지를 보내 드립니다.</p>
+        <a class="cta-btn" href="https://open.kakao.com/o/sJF0K2Zi" target="_blank" rel="noopener noreferrer">카카오톡 오픈채팅으로 문의하기</a>
+        <p class="cta-note">평일 10:00 ~ 20:00 상담 · 오픈채팅에서 테마·생년월일시를 보내 주시면<br>1:1 맞춤 심층 리포트를 안내해 드립니다.</p>
       </div>
     </div>
 
@@ -554,7 +540,6 @@
     <div class="line"></div>
     양력 날짜 기준 · 입춘과 24절기 경계로 연주·월주를 계산합니다.<br>
     자시(23:00~01:00)는 입력하신 날짜의 일진으로 계산했으며, 만세력에 따라 하루 차이가 날 수 있습니다.<br><br>
-    이 페이지는 사주 퍼널 구조를 확인하기 위한 테스트 페이지입니다.<br>
     풀이는 전통 만세력의 천간·지지·오행 계산을 바탕으로 한 참고용 콘텐츠이며,<br>
     의학적 진단이나 투자 판단의 근거로 사용할 수 없습니다.
   </footer>
@@ -1254,14 +1239,14 @@ if (typeof module !== 'undefined' && module.exports) { module.exports = Saju; }
   }
 
   /* ---------- 잠금 해제 ---------- */
+  /* 심층 리포트는 오픈채팅으로 신청을 받은 뒤 1:1로 보내 드립니다.
+     결제 연동을 붙일 때는 결제 확인 뒤에 applyUnlock() 을 호출하면 됩니다. */
   function applyUnlock(silent) {
     state.unlocked = true;
     $('lockCard').style.display = 'none';
-    $('testBanner').classList.add('show');
     $('deepReport').classList.add('show');
     if (!silent) {
-      var target = $('testBanner');
-      var top = target.getBoundingClientRect().top + window.pageYOffset - 16;
+      var top = $('deepReport').getBoundingClientRect().top + window.pageYOffset - 16;
       window.scrollTo({ top: top, behavior: 'smooth' });
     }
   }
@@ -1269,14 +1254,8 @@ if (typeof module !== 'undefined' && module.exports) { module.exports = Saju; }
   function resetLock() {
     state.unlocked = false;
     $('lockCard').style.display = '';
-    $('testBanner').classList.remove('show');
     $('deepReport').classList.remove('show');
   }
-
-  $('unlockBtn').addEventListener('click', function () {
-    /* 실제 운영 시: 여기서 결제(또는 결제 확인) 후 applyUnlock() 을 호출하면 됩니다. */
-    applyUnlock(false);
-  });
 
   $('submitBtn').addEventListener('click', run);
 
@@ -1285,17 +1264,6 @@ if (typeof module !== 'undefined' && module.exports) { module.exports = Saju; }
     $('resultArea').classList.remove('show');
     $('formCard').style.display = '';
     window.scrollTo({ top: 0, behavior: 'smooth' });
-  });
-
-  /* 운영 시 링크를 넣기 전에는 안내만 표시 */
-  els('[data-link-slot]').forEach(function (a) {
-    a.addEventListener('click', function (ev) {
-      if (!a.getAttribute('href') || a.getAttribute('href') === '#') {
-        ev.preventDefault();
-        var which = a.getAttribute('data-link-slot') === 'openchat' ? '오픈채팅' : '스마트스토어';
-        toast('테스트 모드입니다. 운영 시 이 자리에 ' + which + ' 링크를 넣으면 바로 연결됩니다.');
-      }
-    });
   });
 
   /* 엔터 제출 */
