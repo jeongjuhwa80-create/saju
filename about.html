@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e0c0a">
+<title>사이트 소개 | 이루다001 사주 연구소</title>
+<meta name="description" content="이루다001 사주 연구소가 어떤 원리로 사주를 계산하고 어떤 편집 원칙으로 글을 쓰는지 안내합니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://jeongjuhwa80-create.github.io/saju/about.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="이루다001 사주 연구소">
+<meta property="og:title" content="사이트 소개 | 이루다001 사주 연구소">
+<meta property="og:description" content="이루다001 사주 연구소가 어떤 원리로 사주를 계산하고 어떤 편집 원칙으로 글을 쓰는지 안내합니다.">
+<meta property="og:url" content="https://jeongjuhwa80-create.github.io/saju/about.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<style>
+  :root{
+    --bg:#0e0c0a;--gold:#d9b45b;--gold-2:#f2dba6;--gold-dim:rgba(217,180,91,.38);
+    --ink:#ede5d4;--muted:#a2988a;--line:rgba(217,180,91,.22);--card:rgba(255,255,255,.045);
+    --danger:#e0796b;--mok:#4fbf7c;--hwa:#e4573d;--to:#d8a24a;--geum:#cfd6de;--su:#5b9bf0;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:
+      radial-gradient(circle at 50% -12%, rgba(217,180,91,.20), transparent 58%),
+      radial-gradient(circle at 88% 12%, rgba(217,180,91,.07), transparent 42%),
+      repeating-linear-gradient(47deg, rgba(255,255,255,.014) 0 2px, transparent 2px 5px),
+      linear-gradient(180deg, #0e0c0a 0%, #100e0b 55%, #0b0a08 100%);
+    background-attachment:fixed;
+    color:var(--ink);
+    font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","NanumGothic",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:16px;line-height:1.8;letter-spacing:-.01em;
+    -webkit-font-smoothing:antialiased;min-height:100vh;
+  }
+  a{color:var(--gold-2);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  .wrap{max-width:780px;margin:0 auto;padding:0 18px calc(52px + env(safe-area-inset-bottom));}
+
+  /* 상단 */
+  .topbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 0 14px;border-bottom:1px solid var(--line);}
+  .brand{display:flex;align-items:center;gap:9px;font-size:15px;font-weight:800;color:#f6e6c0;letter-spacing:-.02em;}
+  .brand:hover{text-decoration:none;}
+  .brand .mark{
+    width:27px;height:27px;border-radius:8px;display:grid;place-items:center;font-size:12px;
+    color:#231a08;font-weight:800;background:linear-gradient(150deg,#f6e0ac,#d9b45b 70%);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.5);
+  }
+  .gnav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto;}
+  .gnav a{font-size:12.5px;color:var(--muted);padding:6px 10px;border-radius:999px;border:1px solid transparent;white-space:nowrap;}
+  .gnav a:hover{color:var(--gold-2);border-color:var(--gold-dim);text-decoration:none;}
+  .gnav a.on{color:#231a08;font-weight:800;background:linear-gradient(180deg,var(--gold-2),var(--gold));}
+
+  /* 제목 영역 */
+  .crumb{font-size:12px;color:#7e7565;margin:20px 0 0;line-height:1.6;}
+  .crumb a{color:#948a78;}
+  .page-head{padding:16px 0 4px;}
+  .page-head .kicker{
+    display:inline-block;font-size:11.5px;letter-spacing:.16em;color:var(--gold-2);
+    border:1px solid var(--gold-dim);border-radius:999px;padding:4px 12px;
+    background:rgba(217,180,91,.08);
+  }
+  .page-head h1{font-size:23px;line-height:1.45;margin:13px 0 8px;font-weight:800;color:#f3e3bd;letter-spacing:-.02em;}
+  .page-head .meta{font-size:12.5px;color:#7e7565;margin:0;}
+  .lead{
+    font-size:15.5px;color:#d7cdba;margin:16px 0 0;padding:14px 16px;
+    border-left:2px solid var(--gold);background:rgba(217,180,91,.05);border-radius:0 10px 10px 0;
+  }
+  .lead b{color:#f6e6c0;}
+
+  /* 본문 */
+  article h2{
+    font-size:18.5px;margin:38px 0 12px;color:var(--gold-2);font-weight:800;line-height:1.5;
+    padding-bottom:8px;border-bottom:1px solid var(--line);scroll-margin-top:14px;
+  }
+  article h3{font-size:16px;margin:24px 0 8px;color:#f0e2c2;font-weight:700;}
+  article p{margin:0 0 14px;font-size:15.5px;color:#ded5c3;}
+  article ul,article ol{margin:0 0 16px;padding-left:20px;}
+  article li{margin:0 0 7px;font-size:15px;color:#ded5c3;}
+  article li::marker{color:var(--gold);}
+  article b,article strong{color:#f6e6c0;}
+  article hr{border:0;height:1px;background:linear-gradient(90deg,transparent,rgba(217,180,91,.22),transparent);margin:30px 0;}
+
+  .tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px 0 16px;border-radius:12px;border:1px solid var(--line);}
+  table{width:100%;border-collapse:collapse;font-size:13.8px;background:rgba(255,255,255,.025);}
+  th,td{padding:9px 11px;text-align:left;border-bottom:1px solid rgba(217,180,91,.14);vertical-align:top;line-height:1.65;}
+  th{background:rgba(217,180,91,.10);color:var(--gold-2);font-weight:700;font-size:12.8px;white-space:nowrap;}
+  td{color:#d9d0be;}
+  tr:last-child td{border-bottom:0;}
+  td em{font-style:normal;color:#a2988a;font-size:12.5px;}
+  .tcap{font-size:11.5px;color:#7e7565;margin:-8px 0 18px;line-height:1.6;}
+
+  .box{
+    border:1px solid var(--line);border-radius:14px;padding:15px 16px 4px;margin:18px 0;
+    background:linear-gradient(160deg, rgba(255,255,255,.055), rgba(255,255,255,.018));
+  }
+  .box h3{margin:0 0 8px;font-size:14.5px;color:var(--gold-2);}
+  .box p{font-size:14.5px;margin:0 0 11px;}
+  .box ul{margin:0 0 12px;padding-left:18px;}
+  .box li{font-size:14.3px;}
+  .box.sum{background:linear-gradient(180deg, rgba(217,180,91,.11), rgba(217,180,91,.03));border-color:rgba(217,180,91,.34);}
+  .box.warn{border-color:rgba(224,121,107,.38);background:rgba(224,121,107,.05);}
+  .box.warn h3{color:#f0b6aa;}
+
+  /* 목차 */
+  .toc{margin:20px 0 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.03);}
+  .toc .t{font-size:12px;letter-spacing:.12em;color:var(--gold);margin:0 0 8px;font-weight:700;}
+  .toc ol{margin:0;padding-left:18px;}
+  .toc li{margin:0 0 4px;font-size:13.8px;}
+  .toc a{color:#cdc4b2;}
+  .toc a:hover{color:var(--gold-2);}
+
+  /* 관련 글 / CTA */
+  .rel{margin:34px 0 0;}
+  .rel .t{font-size:12px;letter-spacing:.12em;color:var(--gold);margin:0 0 4px;font-weight:700;}
+  .rel ul{list-style:none;padding:0;margin:0;}
+  .rel li{border-bottom:1px dashed rgba(217,180,91,.18);}
+  .rel li:last-child{border-bottom:0;}
+  .rel a{display:block;padding:11px 2px;font-size:14.3px;color:#e6dcc8;line-height:1.55;}
+  .rel a:hover{color:var(--gold-2);text-decoration:none;}
+
+  .cta{
+    margin:26px 0 0;padding:18px 16px;border:1px solid rgba(217,180,91,.34);border-radius:16px;
+    background:linear-gradient(180deg, rgba(217,180,91,.10), rgba(0,0,0,.25));text-align:center;
+  }
+  .cta h3{margin:0 0 6px;font-size:14.5px;color:#fff6e2;}
+  .cta p{margin:0 0 13px;font-size:12.8px;color:var(--muted);line-height:1.7;}
+  .btn{
+    display:inline-block;padding:12px 20px;border-radius:12px;font-size:13.5px;font-weight:800;
+    color:#241a06;background:linear-gradient(180deg,#f6e0ac,#d9b45b 62%,#c49b3c);
+    box-shadow:0 12px 26px -16px rgba(217,180,91,.95), inset 0 1px 0 rgba(255,255,255,.5);line-height:1.3;
+  }
+  .btn:hover{text-decoration:none;filter:brightness(1.03);}
+  .btn.ghost{background:transparent;color:var(--gold-2);border:1px solid var(--gold-dim);box-shadow:none;font-weight:700;margin-left:4px;}
+
+  /* 가이드 목록 카드 */
+  .grid{display:grid;grid-template-columns:1fr;gap:12px;margin:22px 0 0;}
+  .gcard{
+    display:block;border:1px solid var(--line);border-radius:15px;padding:15px 16px;
+    background:linear-gradient(160deg, rgba(255,255,255,.055), rgba(255,255,255,.018));
+    color:inherit;transition:border-color .15s ease, transform .15s ease;
+  }
+  .gcard:hover{text-decoration:none;border-color:rgba(217,180,91,.5);transform:translateY(-1px);}
+  .gcard .n{font-size:11px;color:var(--gold);letter-spacing:.12em;font-weight:700;}
+  .gcard .t{display:block;font-size:15.2px;font-weight:700;color:#f6e6c0;margin:5px 0 6px;line-height:1.45;}
+  .gcard .d{font-size:12.8px;color:var(--muted);line-height:1.65;}
+
+  /* 하단 */
+  .foot{margin-top:44px;padding-top:20px;border-top:1px solid var(--line);font-size:12px;color:#6d6455;line-height:1.95;text-align:center;}
+  .fnav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;margin-bottom:12px;}
+  .fnav a{color:#a2988a;font-size:12.5px;}
+  .fnav a:hover{color:var(--gold-2);}
+  .foot .biz{color:#6d6455;font-size:11.5px;}
+
+  @media (min-width:700px){ .grid{grid-template-columns:1fr 1fr;} }
+  @media (max-width:560px){
+    body{font-size:15px;line-height:1.78;}
+    .wrap{padding:0 14px calc(44px + env(safe-area-inset-bottom));}
+    .topbar{padding:12px 0 10px;gap:8px;}
+    .gnav{margin-left:0;width:100%;gap:2px;}
+    .gnav a{padding:5px 8px;font-size:12px;}
+    .page-head h1{font-size:21px;}
+    .page-head{padding:12px 0 2px;}
+    article h2{font-size:17.5px;margin-top:30px;}
+    article p{font-size:15px;}
+    article li{font-size:14.5px;}
+    .lead{font-size:14.5px;padding:12px 14px;}
+    th,td{padding:8px 9px;font-size:13px;}
+    table{font-size:13px;}
+    .btn{padding:11px 16px;}
+    .btn.ghost{margin-left:0;margin-top:8px;}
+  }
+  @media (prefers-reduced-motion:reduce){ *{transition:none !important;} }
+</style>
+
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="mark">丁</span>이루다001 사주 연구소</a>
+    <nav class="gnav" aria-label="주요 메뉴">
+      <a href="index.html">무료 사주 계산기</a>
+      <a href="guides/index.html">사주 가이드 10선</a>
+      <a href="about.html" class="on">소개</a>
+      <a href="contact.html">문의</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumb" aria-label="위치"><a href="index.html">홈</a> › 사이트 소개</nav>
+    <div class="page-head">
+      <span class="kicker">ABOUT</span>
+      <h1>이루다001 사주 연구소 소개</h1>
+      <p class="meta">만세력 계산 원리와 편집 원칙 안내 · 2026년 12월 5일</p>
+    </div>
+    <p class="lead">이 사이트는 <b>전통 만세력(萬歲曆)의 계산 원리를 그대로 구현한 무료 사주 계산기</b>와, 그 원리를 설명하는 교양 콘텐츠를 함께 제공합니다. 이 페이지에서는 누가 어떤 원칙으로 이 사이트를 운영하는지, 사주를 어떤 방식으로 계산하는지 투명하게 밝힙니다.</p>
+
+    <article>
+      <h2 id="who">누가 운영하나요</h2>
+      <p>이루다001 사주 연구소는 개인이 운영하는 소규모 사이트입니다. 사주명리학을 오래 공부해 온 운영자가 만세력 계산을 직접 구현하고, 그 계산을 바탕으로 읽기 쉬운 해설을 작성합니다. 대형 상담 업체나 예언 서비스가 아니며, <b>결과를 과장하거나 두려움을 자극하는 방식의 상담은 하지 않습니다</b>.</p>
+      <p>사이트는 크게 세 부분으로 이루어집니다. 첫째, 이름과 생년월일을 넣으면 사주 원국과 오행의 균형을 보여 주는 <b>무료 계산기</b>. 둘째, 사주의 기본 개념을 설명하는 <b>가이드 10선</b>. 셋째, 더 깊은 풀이를 원하는 분을 위한 <b>1:1 유료 상담</b>입니다. 무료 계산기와 가이드는 회원가입 없이 이용할 수 있습니다.</p>
+
+      <h2 id="principle">만세력 계산 원리</h2>
+      <p>사주를 세우는 일은 결국 네 개의 기둥에 천간과 지지를 배정하는 작업입니다. 이 사이트는 다음 기준으로 계산합니다.</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>항목</th><th>계산 기준</th></tr></thead>
+          <tbody>
+            <tr><td>일주(日柱)</td><td>60갑자 순환. 기준일 2000년 1월 1일 = 무오(戊午)일로 두고 율리우스적일(JDN)로 역산</td></tr>
+            <tr><td>연주(年柱)</td><td>입춘(태양 황경 315°)을 해의 시작으로 계산</td></tr>
+            <tr><td>월주(月柱)</td><td>24절기(황경 30° 간격)로 월지를 정하고, 오호둔(五虎遁)으로 천간 배정</td></tr>
+            <tr><td>시주(時柱)</td><td>12시진(자시 23:00~01:00 등)으로 시지를 정하고, 오자둔(五鼠遁)으로 천간 배정</td></tr>
+            <tr><td>태양 황경</td><td>Meeus 저정밀 태양 위치식 사용 (오차 약 0.01°, 시간으로 약 15분)</td></tr>
+            <tr><td>시간대</td><td>한국표준시(KST, UTC+9) 기준</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tcap">표 1. 사이트의 사주 계산 기준. 모든 계산은 이용자의 브라우저 안에서 이루어집니다.</p>
+      <h3>왜 절기를 기준으로 하나요</h3>
+      <p>사주의 해와 달은 달력의 1월 1일이나 1일이 아니라 <b>태양의 위치</b>로 바뀝니다. 그래서 입춘 전에 태어나면 해가 바뀌지 않은 것으로 보고, 절입일을 기준으로 월을 나눕니다. 이 원리를 따르지 않으면 1월생과 2월 초생의 연주·월주가 한 칸씩 어긋나게 됩니다.</p>
+      <h3>계산의 한계</h3>
+      <p>정직하게 밝혀 둘 부분이 있습니다. 첫째, 태양 황경 계산에 저정밀식을 쓰기 때문에 절입 시각이 전문 만세력과 <b>1~2분에서 길게는 15분 정도 차이 날 수 있습니다</b>. 절입일 당일 태어난 경우 만세력에 따라 월주가 달라질 수 있습니다. 둘째, 음력 생일은 지원하지 않으므로 양력으로 변환해 입력해야 합니다. 셋째, 진태양시(경도 보정)와 과거 서머타임은 반영하지 않고 한국표준시만 사용합니다.</p>
+      <p>이런 차이는 대부분의 경우 결과에 영향을 주지 않지만, 경계 시각에 태어난 분은 전문 만세력과 대조해 보시길 권합니다.</p>
+
+      <h2 id="editorial">편집 원칙</h2>
+      <p>가이드와 풀이 글은 다음 다섯 가지 원칙에 따라 작성합니다.</p>
+      <ol>
+        <li><b>원리를 먼저 설명합니다.</b> 결론만 제시하지 않고, 왜 그렇게 계산되는지를 함께 적습니다.</li>
+        <li><b>단정하지 않습니다.</b> "반드시 그렇다", "~하면 안 된다" 같은 표현 대신 경향과 조건을 설명합니다.</li>
+        <li><b>두려움을 팔지 않습니다.</b> 삼재·공망·흉살 같은 개념도 계산 원리와 현대적 해석을 함께 제시합니다.</li>
+        <li><b>전문 영역을 침범하지 않습니다.</b> 의학적 진단, 법률 판단, 투자 권유는 하지 않습니다.</li>
+        <li><b>출처를 밝힙니다.</b> 유파에 따라 해석이 갈리는 부분은 그 사실을 글에 적습니다.</li>
+      </ol>
+      <p>사주는 참고용 교양 콘텐츠입니다. 인생의 중요한 결정은 언제나 현실의 조건과 본인의 판단으로 이루어져야 합니다.</p>
+
+      <h2 id="structure">사이트 구성</h2>
+      <ul>
+        <li><b><a href="index.html">무료 사주 계산기</a></b> — 사주 원국, 오행 분포, 일간 성향, 2027년 월별 흐름을 무료로 확인</li>
+        <li><b><a href="guides/index.html">사주 가이드 10선</a></b> — 4기둥, 음양오행, 일간, 십성, 대운·세운, 재물운, 궁합, 삼재·공망, 활용법</li>
+        <li><b><a href="contact.html">문의</a></b> — 1:1 심층 상담 신청, 오류 제보, 개인정보 관련 문의</li>
+        <li><b><a href="privacy.html">개인정보처리방침</a></b> — 입력 정보의 처리 방식과 광고 쿠키 안내</li>
+      </ul>
+
+      <h2 id="disclaimer">면책 안내</h2>
+      <div class="box warn">
+        <h3>꼭 읽어 주세요</h3>
+        <p>이 사이트의 모든 풀이는 전통 만세력의 천간·지지·오행 계산을 바탕으로 한 <b>참고용 콘텐츠</b>입니다. 의학적 진단, 법률 자문, 투자 판단의 근거로 사용할 수 없으며, 풀이를 근거로 한 결정의 결과에 대해 사이트는 책임지지 않습니다. 건강 이상이 느껴지면 의료기관을, 법적 문제가 있으면 전문가를 찾아 주세요.</p>
+      </div>
+
+      <div class="cta">
+        <h3>먼저 내 사주 원국을 확인해 보세요</h3>
+        <p>이름과 생년월일만 넣으면 만세력으로 사주 원국과 오행의 균형을<br>무료로 정리해 드립니다. 입력한 정보는 서버로 전송되지 않습니다.</p>
+        <a class="btn" href="index.html">무료 사주 계산기 열기</a>
+        <a class="btn ghost" href="guides/index.html">가이드 10선 보기</a>
+      </div>
+    </article>
+  </main>
+  <footer class="foot">
+    <nav class="fnav" aria-label="하단 메뉴">
+      <a href="index.html">무료 사주 계산기</a>
+      <a href="guides/index.html">사주 가이드</a>
+      <a href="about.html">사이트 소개</a>
+      <a href="privacy.html">개인정보처리방침</a>
+      <a href="contact.html">문의</a>
+    </nav>
+    <div class="biz">
+      이루다001 사주 연구소 · 대표 이루다001 · jeongjuhwa80@gmail.com<br>
+      생년월일과 출생 시간은 서버로 전송되지 않고 이용자 브라우저 안에서만 계산됩니다.<br>
+      본 사이트의 풀이는 전통 만세력의 천간·지지·오행 계산을 바탕으로 한 참고용 교양 콘텐츠이며,<br>
+      의학적 진단이나 투자 판단의 근거로 사용할 수 없습니다.
+    </div>
+    <div style="margin-top:10px;color:#5f5749">© 2026 이루다001 사주 연구소</div>
+  </footer>
+</div>
+</body>
+</html>

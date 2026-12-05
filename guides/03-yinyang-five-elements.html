@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e0c0a">
+<title>음양오행 — 목·화·토·금·수의 상생과 상극을 쉽게 이해하기 | 이루다001 사주 연구소</title>
+<meta name="description" content="음양의 구분과 오행 다섯 기운의 성질, 상생과 상극이 도는 순서를 그림처럼 풀어 설명하고, 내 사주에서 이를 읽는 방법을 안내합니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://jeongjuhwa80-create.github.io/saju/guides/03-yinyang-five-elements">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="이루다001 사주 연구소">
+<meta property="og:title" content="음양오행 — 목·화·토·금·수의 상생과 상극을 쉽게 이해하기 | 이루다001 사주 연구소">
+<meta property="og:description" content="음양의 구분과 오행 다섯 기운의 성질, 상생과 상극이 도는 순서를 그림처럼 풀어 설명하고, 내 사주에서 이를 읽는 방법을 안내합니다.">
+<meta property="og:url" content="https://jeongjuhwa80-create.github.io/saju/guides/03-yinyang-five-elements">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<style>
+  :root{
+    --bg:#0e0c0a;--gold:#d9b45b;--gold-2:#f2dba6;--gold-dim:rgba(217,180,91,.38);
+    --ink:#ede5d4;--muted:#a2988a;--line:rgba(217,180,91,.22);--card:rgba(255,255,255,.045);
+    --danger:#e0796b;--mok:#4fbf7c;--hwa:#e4573d;--to:#d8a24a;--geum:#cfd6de;--su:#5b9bf0;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:
+      radial-gradient(circle at 50% -12%, rgba(217,180,91,.20), transparent 58%),
+      radial-gradient(circle at 88% 12%, rgba(217,180,91,.07), transparent 42%),
+      repeating-linear-gradient(47deg, rgba(255,255,255,.014) 0 2px, transparent 2px 5px),
+      linear-gradient(180deg, #0e0c0a 0%, #100e0b 55%, #0b0a08 100%);
+    background-attachment:fixed;
+    color:var(--ink);
+    font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","NanumGothic",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:16px;line-height:1.8;letter-spacing:-.01em;
+    -webkit-font-smoothing:antialiased;min-height:100vh;
+  }
+  a{color:var(--gold-2);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  .wrap{max-width:780px;margin:0 auto;padding:0 18px calc(52px + env(safe-area-inset-bottom));}
+
+  /* 상단 */
+  .topbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 0 14px;border-bottom:1px solid var(--line);}
+  .brand{display:flex;align-items:center;gap:9px;font-size:15px;font-weight:800;color:#f6e6c0;letter-spacing:-.02em;}
+  .brand:hover{text-decoration:none;}
+  .brand .mark{
+    width:27px;height:27px;border-radius:8px;display:grid;place-items:center;font-size:12px;
+    color:#231a08;font-weight:800;background:linear-gradient(150deg,#f6e0ac,#d9b45b 70%);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.5);
+  }
+  .gnav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto;}
+  .gnav a{font-size:12.5px;color:var(--muted);padding:6px 10px;border-radius:999px;border:1px solid transparent;white-space:nowrap;}
+  .gnav a:hover{color:var(--gold-2);border-color:var(--gold-dim);text-decoration:none;}
+  .gnav a.on{color:#231a08;font-weight:800;background:linear-gradient(180deg,var(--gold-2),var(--gold));}
+
+  /* 제목 영역 */
+  .crumb{font-size:12px;color:#7e7565;margin:20px 0 0;line-height:1.6;}
+  .crumb a{color:#948a78;}
+  .page-head{padding:16px 0 4px;}
+  .page-head .kicker{
+    display:inline-block;font-size:11.5px;letter-spacing:.16em;color:var(--gold-2);
+    border:1px solid var(--gold-dim);border-radius:999px;padding:4px 12px;
+    background:rgba(217,180,91,.08);
+  }
+  .page-head h1{font-size:23px;line-height:1.45;margin:13px 0 8px;font-weight:800;color:#f3e3bd;letter-spacing:-.02em;}
+  .page-head .meta{font-size:12.5px;color:#7e7565;margin:0;}
+  .lead{
+    font-size:15.5px;color:#d7cdba;margin:16px 0 0;padding:14px 16px;
+    border-left:2px solid var(--gold);background:rgba(217,180,91,.05);border-radius:0 10px 10px 0;
+  }
+  .lead b{color:#f6e6c0;}
+
+  /* 본문 */
+  article h2{
+    font-size:18.5px;margin:38px 0 12px;color:var(--gold-2);font-weight:800;line-height:1.5;
+    padding-bottom:8px;border-bottom:1px solid var(--line);scroll-margin-top:14px;
+  }
+  article h3{font-size:16px;margin:24px 0 8px;color:#f0e2c2;font-weight:700;}
+  article p{margin:0 0 14px;font-size:15.5px;color:#ded5c3;}
+  article ul,article ol{margin:0 0 16px;padding-left:20px;}
+  article li{margin:0 0 7px;font-size:15px;color:#ded5c3;}
+  article li::marker{color:var(--gold);}
+  article b,article strong{color:#f6e6c0;}
+  article hr{border:0;height:1px;background:linear-gradient(90deg,transparent,rgba(217,180,91,.22),transparent);margin:30px 0;}
+
+  .tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px 0 16px;border-radius:12px;border:1px solid var(--line);}
+  table{width:100%;border-collapse:collapse;font-size:13.8px;background:rgba(255,255,255,.025);}
+  th,td{padding:9px 11px;text-align:left;border-bottom:1px solid rgba(217,180,91,.14);vertical-align:top;line-height:1.65;}
+  th{background:rgba(217,180,91,.10);color:var(--gold-2);font-weight:700;font-size:12.8px;white-space:nowrap;}
+  td{color:#d9d0be;}
+  tr:last-child td{border-bottom:0;}
+  td em{font-style:normal;color:#a2988a;font-size:12.5px;}
+  .tcap{font-size:11.5px;color:#7e7565;margin:-8px 0 18px;line-height:1.6;}
+
+  .box{
+    border:1px solid var(--line);border-radius:14px;padding:15px 16px 4px;margin:18px 0;
+    background:linear-gradient(160deg, rgba(255,255,255,.055), rgba(255,255,255,.018));
+  }
+  .box h3{margin:0 0 8px;font-size:14.5px;color:var(--gold-2);}
+  .box p{font-size:14.5px;margin:0 0 11px;}
+  .box ul{margin:0 0 12px;padding-left:18px;}
+  .box li{font-size:14.3px;}
+  .box.sum{background:linear-gradient(180deg, rgba(217,180,91,.11), rgba(217,180,91,.03));border-color:rgba(217,180,91,.34);}
+  .box.warn{border-color:rgba(224,121,107,.38);background:rgba(224,121,107,.05);}
+  .box.warn h3{color:#f0b6aa;}
+
+  /* 목차 */
+  .toc{margin:20px 0 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.03);}
+  .toc .t{font-size:12px;letter-spacing:.12em;color:var(--gold);margin:0 0 8px;font-weight:700;}
+  .toc ol{margin:0;padding-left:18px;}
+  .toc li{margin:0 0 4px;font-size:13.8px;}
+  .toc a{color:#cdc4b2;}
+  .toc a:hover{color:var(--gold-2);}
+
+  /* 관련 글 / CTA */
+  .rel{margin:34px 0 0;}
+  .rel .t{font-size:12px;letter-spacing:.12em;color:var(--gold);margin:0 0 4px;font-weight:700;}
+  .rel ul{list-style:none;padding:0;margin:0;}
+  .rel li{border-bottom:1px dashed rgba(217,180,91,.18);}
+  .rel li:last-child{border-bottom:0;}
+  .rel a{display:block;padding:11px 2px;font-size:14.3px;color:#e6dcc8;line-height:1.55;}
+  .rel a:hover{color:var(--gold-2);text-decoration:none;}
+
+  .cta{
+    margin:26px 0 0;padding:18px 16px;border:1px solid rgba(217,180,91,.34);border-radius:16px;
+    background:linear-gradient(180deg, rgba(217,180,91,.10), rgba(0,0,0,.25));text-align:center;
+  }
+  .cta h3{margin:0 0 6px;font-size:14.5px;color:#fff6e2;}
+  .cta p{margin:0 0 13px;font-size:12.8px;color:var(--muted);line-height:1.7;}
+  .btn{
+    display:inline-block;padding:12px 20px;border-radius:12px;font-size:13.5px;font-weight:800;
+    color:#241a06;background:linear-gradient(180deg,#f6e0ac,#d9b45b 62%,#c49b3c);
+    box-shadow:0 12px 26px -16px rgba(217,180,91,.95), inset 0 1px 0 rgba(255,255,255,.5);line-height:1.3;
+  }
+  .btn:hover{text-decoration:none;filter:brightness(1.03);}
+  .btn.ghost{background:transparent;color:var(--gold-2);border:1px solid var(--gold-dim);box-shadow:none;font-weight:700;margin-left:4px;}
+
+  /* 가이드 목록 카드 */
+  .grid{display:grid;grid-template-columns:1fr;gap:12px;margin:22px 0 0;}
+  .gcard{
+    display:block;border:1px solid var(--line);border-radius:15px;padding:15px 16px;
+    background:linear-gradient(160deg, rgba(255,255,255,.055), rgba(255,255,255,.018));
+    color:inherit;transition:border-color .15s ease, transform .15s ease;
+  }
+  .gcard:hover{text-decoration:none;border-color:rgba(217,180,91,.5);transform:translateY(-1px);}
+  .gcard .n{font-size:11px;color:var(--gold);letter-spacing:.12em;font-weight:700;}
+  .gcard .t{display:block;font-size:15.2px;font-weight:700;color:#f6e6c0;margin:5px 0 6px;line-height:1.45;}
+  .gcard .d{font-size:12.8px;color:var(--muted);line-height:1.65;}
+
+  /* 하단 */
+  .foot{margin-top:44px;padding-top:20px;border-top:1px solid var(--line);font-size:12px;color:#6d6455;line-height:1.95;text-align:center;}
+  .fnav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;margin-bottom:12px;}
+  .fnav a{color:#a2988a;font-size:12.5px;}
+  .fnav a:hover{color:var(--gold-2);}
+  .foot .biz{color:#6d6455;font-size:11.5px;}
+
+  @media (min-width:700px){ .grid{grid-template-columns:1fr 1fr;} }
+  @media (max-width:560px){
+    body{font-size:15px;line-height:1.78;}
+    .wrap{padding:0 14px calc(44px + env(safe-area-inset-bottom));}
+    .topbar{padding:12px 0 10px;gap:8px;}
+    .gnav{margin-left:0;width:100%;gap:2px;}
+    .gnav a{padding:5px 8px;font-size:12px;}
+    .page-head h1{font-size:21px;}
+    .page-head{padding:12px 0 2px;}
+    article h2{font-size:17.5px;margin-top:30px;}
+    article p{font-size:15px;}
+    article li{font-size:14.5px;}
+    .lead{font-size:14.5px;padding:12px 14px;}
+    th,td{padding:8px 9px;font-size:13px;}
+    table{font-size:13px;}
+    .btn{padding:11px 16px;}
+    .btn.ghost{margin-left:0;margin-top:8px;}
+  }
+  @media (prefers-reduced-motion:reduce){ *{transition:none !important;} }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "음양오행 — 목·화·토·금·수의 상생과 상극을 쉽게 이해하기", "description": "음양의 구분과 오행 다섯 기운의 성질, 상생과 상극이 도는 순서를 그림처럼 풀어 설명하고, 내 사주에서 이를 읽는 방법을 안내합니다.", "inLanguage": "ko", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "author": {"@type": "Organization", "name": "이루다001 사주 연구소"}, "publisher": {"@type": "Organization", "name": "이루다001 사주 연구소"}, "mainEntityOfPage": "https://jeongjuhwa80-create.github.io/saju/guides/03-yinyang-five-elements"}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="../index.html"><span class="mark">丁</span>이루다001 사주 연구소</a>
+    <nav class="gnav" aria-label="주요 메뉴">
+      <a href="../index.html">무료 사주 계산기</a>
+      <a href="../guides/index.html" class="on">사주 가이드 10선</a>
+      <a href="../about.html">소개</a>
+      <a href="../contact.html">문의</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumb" aria-label="위치"><a href="../index.html">홈</a> › <a href="index.html">사주 가이드</a> › 음양오행</nav>
+    <div class="page-head">
+      <span class="kicker">SAJU GUIDE 03</span>
+      <h1>음양오행 — 목·화·토·금·수의 상생과 상극을 쉽게 이해하기</h1>
+      <p class="meta">이루다001 사주 연구소 · 읽는 시간 약 7분 · 2026년 12월 5일</p>
+    </div>
+    <p class="lead">사주에서 오행은 좋고 나쁨을 가르는 표가 아닙니다. <b>다섯 기운이 서로를 낳고 서로를 다스리며 도는 관계</b>를 읽는 도구입니다. 상생(相生)과 상극(相剋)의 순서를 한 번 잡아 두면 이후 어떤 글을 읽어도 훨씬 수월해집니다.</p>
+      <nav class="toc" aria-label="목차"><p class="t">이 글의 목차</p><ol><li><a href="#yinyang">음양(陰陽) — 두 가지 방향</a></li><li><a href="#five">다섯 기운의 성질</a></li><li><a href="#saeng">상생(相生) — 서로를 낳는 고리</a></li><li><a href="#geuk">상극(相剋) — 서로를 다스리는 고리</a></li><li><a href="#five-relations">오행에서 십성으로 — 관계에 이름 붙이기</a></li><li><a href="#balance">태과와 불급 — 넘침과 모자람</a></li><li><a href="#apply">내 사주에서 오행을 읽는 순서</a></li></ol></nav>
+    <article>
+      <h2 id="yinyang">음양(陰陽) — 두 가지 방향</h2>
+      <p>음양은 좋고 나쁨이 아니라 <b>방향과 성질의 구분</b>입니다. 양(陽)은 밝음·바깥·적극·확산·홀수의 성질을, 음(陰)은 어둠·안쪽·수용·응축·짝수의 성질을 가집니다. 낮과 밤이 모두 있어야 하루가 완성되듯, 음양은 어느 한쪽이 우월한 관계가 아닙니다.</p>
+      <p>사주에서는 천간과 지지 각각에 음양이 배정되어 있습니다. 천간은 갑·병·무·경·임이 양, 을·정·기·신·계가 음입니다. 지지는 자·인·진·오·신·술이 양, 축·묘·사·미·유·해가 음입니다. 이 구분이 중요한 이유는, 뒤에서 배우는 십성(十星)이 <b>오행의 관계 + 음양의 일치 여부</b>로 열 가지 이름을 나누기 때문입니다.</p>
+
+      <h2 id="five">다섯 기운의 성질</h2>
+      <p>오행은 세상을 다섯 가지 성질로 나누어 보는 틀입니다. 나무·불·흙·쇠·물이라는 실제 물질이 아니라, 그 물질이 지닌 <b>움직임의 성질</b>을 뜻합니다.</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>오행</th><th>이미지</th><th>성질</th><th>계절</th><th>방위</th><th>색</th></tr></thead>
+          <tbody>
+            <tr><td>목(木)</td><td>나무·풀</td><td>성장, 기획, 시작, 뻗어 나감</td><td>봄</td><td>동쪽</td><td>청록·초록</td></tr>
+            <tr><td>화(火)</td><td>불·햇빛</td><td>열정, 표현, 확산, 드러냄</td><td>여름</td><td>남쪽</td><td>빨강·주황</td></tr>
+            <tr><td>토(土)</td><td>흙·산</td><td>안정, 중재, 저장, 신뢰</td><td>환절기</td><td>중앙</td><td>노랑·베이지</td></tr>
+            <tr><td>금(金)</td><td>쇠·보석</td><td>결단, 질서, 정리, 단단함</td><td>가을</td><td>서쪽</td><td>흰색·은색</td></tr>
+            <tr><td>수(水)</td><td>물·바다</td><td>지혜, 유연, 흐름, 저장과 순환</td><td>겨울</td><td>북쪽</td><td>검정·남색</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tcap">표 1. 오행의 기본 속성. 토(土)는 사계절의 끝자락, 즉 계절이 바뀌는 환절기에 배속합니다.</p>
+      <p>전통적으로 오행에는 사람의 덕목도 대응시켰습니다. 목은 어짊(仁), 화는 예의(禮), 토는 믿음(信), 금은 의로움(義), 수는 지혜(智)입니다. 이 대응은 해석의 참고가 될 뿐, 특정 오행이 부족하다고 해서 그 덕목이 없다는 뜻은 아닙니다.</p>
+
+      <h2 id="saeng">상생(相生) — 서로를 낳는 고리</h2>
+      <p>상생은 앞의 기운이 다음 기운을 살리는 관계입니다. 순서는 다음과 같이 이어집니다.</p>
+      <p style="font-size:15px;color:#f0e2c2;background:rgba(217,180,91,.07);border:1px solid var(--line);border-radius:12px;padding:13px 15px;line-height:1.9">
+        <b>목생화(木生火)</b> 나무가 타서 불을 피운다 →<br>
+        <b>화생토(火生土)</b> 불이 타고 남은 재가 흙이 된다 →<br>
+        <b>토생금(土生金)</b> 흙 속에서 쇠와 광물이 나온다 →<br>
+        <b>금생수(金生水)</b> 쇠붙이에 물방울이 맺힌다 →<br>
+        <b>수생목(水生木)</b> 물이 나무를 자라게 한다
+      </p>
+      <p>이 다섯 고리는 실제로 사주 해석에서 가장 자주 쓰이는 도구입니다. 예를 들어 일간이 목(木)인 사람에게 수(水)의 기운이 있으면 '나를 살려 주는 기운'이 된다고 읽습니다. 이것이 인성(印星)이고, 배움·보호·후원으로 해석됩니다.</p>
+
+      <h2 id="geuk">상극(相剋) — 서로를 다스리는 고리</h2>
+      <p>상극은 앞의 기운이 다음 기운을 제어하는 관계입니다. 순서는 별개로 돌아갑니다.</p>
+      <p style="font-size:15px;color:#f0e2c2;background:rgba(217,180,91,.07);border:1px solid var(--line);border-radius:12px;padding:13px 15px;line-height:1.9">
+        <b>목극토(木剋土)</b> 나무뿌리가 흙을 파고든다 →<br>
+        <b>토극수(土剋水)</b> 흙이 물길을 막는다 →<br>
+        <b>수극화(水剋火)</b> 물이 불을 끈다 →<br>
+        <b>화극금(火剋金)</b> 불이 쇠를 녹인다 →<br>
+        <b>금극목(金剋木)</b> 쇠가 나무를 벤다
+      </p>
+      <p>상극이라는 말 때문에 나쁜 관계로 오해하기 쉽지만, 실제로는 <b>없으면 안 되는 제어 장치</b>입니다. 물이 없으면 흙은 메마르고, 나무를 다스리는 쇠가 없으면 숲은 뒤엉킵니다. 사주에서 상극은 압박·책임·규율로 나타나지만, 동시에 사람이 흐트러지지 않게 잡아 주는 힘이기도 합니다.</p>
+      <div class="box">
+        <h3>같은 오행끼리 만나면</h3>
+        <p>목과 목처럼 같은 기운이 겹치면 비화(比和)라고 합니다. 이때는 서로 돕는 동지가 되는 경우도 있고, 같은 방향으로 힘이 쏠려 과열되는 경우도 있습니다. 어느 쪽이 되는지는 그 기운이 사주에서 넘치는지 모자라는지에 따라 갈립니다.</p>
+      </div>
+
+      <h2 id="five-relations">오행에서 십성으로 — 관계에 이름 붙이기</h2>
+      <p>일간을 기준으로 오행의 관계를 정리하면 다음과 같이 다섯 갈래가 됩니다. 여기에 음양 일치 여부를 더하면 열 가지 십성이 완성됩니다.</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>일간과의 관계</th><th>이름</th><th>뜻</th><th>생활에서의 모습</th></tr></thead>
+          <tbody>
+            <tr><td>나를 생하는 기운</td><td>인성(印星)</td><td>받쳐 주는 힘</td><td>배움, 자격, 보호자, 문서</td></tr>
+            <tr><td>내가 생하는 기운</td><td>식상(食傷)</td><td>내보내는 힘</td><td>표현, 기술, 결과물, 자녀</td></tr>
+            <tr><td>내가 극하는 기운</td><td>재성(財星)</td><td>다스려 얻는 것</td><td>재물, 성과, 현실 감각</td></tr>
+            <tr><td>나를 극하는 기운</td><td>관성(官星)</td><td>나를 잡아 주는 힘</td><td>직장, 규칙, 책임, 배우자(여성 기준)</td></tr>
+            <tr><td>나와 같은 기운</td><td>비겁(比劫)</td><td>나란히 서는 힘</td><td>동료, 경쟁, 자존심, 추진력</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tcap">표 2. 오행 관계와 십성의 대응. 상세한 내용은 <a href="05-ten-gods.html">십성 가이드</a>에서 다룹니다.</p>
+
+      <h2 id="balance">태과와 불급 — 넘침과 모자람</h2>
+      <p>사주에서 오행의 균형을 볼 때 자주 쓰는 말이 태과(太過)와 불급(不及)입니다. 태과는 어떤 기운이 지나치게 많은 상태, 불급은 지나치게 적은 상태입니다. 흔히 "물이 부족한 사주"라고 말하는 것은 불급을 뜻합니다.</p>
+      <p>중요한 것은 <b>많다고 무조건 나쁘고 적다고 무조건 나쁜 것이 아니라는 점</b>입니다. 예를 들어 수(水)가 넘치는 사주에서는 수를 눌러 줄 토(土)의 역할이 중요해지고, 수가 모자란 사주에서는 금(金)이 수를 낳아 주는 통로가 됩니다. 즉 판단은 '개수'가 아니라 '관계'로 합니다.</p>
+      <p>실제로 오행의 개수를 세는 방식에는 여러 유파가 있습니다. 지지의 지장간을 모두 반영하면 결과가 달라지고, 계절의 힘(월령)을 가중하면 또 달라집니다. 그래서 개수만 보고 단정하기보다, 어떤 기운이 계절의 주도권을 쥐고 있는지를 함께 보는 편이 정확합니다.</p>
+
+      <h2 id="apply">내 사주에서 오행을 읽는 순서</h2>
+      <ol>
+        <li><b>일간의 오행을 확인한다.</b> 이것이 기준입니다.</li>
+        <li><b>여덟 글자의 오행 분포를 센다.</b> 무료 계산기에서도 막대로 보여 주는 부분입니다.</li>
+        <li><b>강한 기운이 어디에 쓰이는지 본다.</b> 강한 기운은 억누르기보다 일에 쓰는 편이 낫습니다.</li>
+        <li><b>약한 기운을 생활에서 보완한다.</b> 색·방위·습관 같은 환경 요소로 조금씩 채우는 방식입니다.</li>
+      </ol>
+      <p>여기서 한 가지 분명히 해 둘 것이 있습니다. 색깔 소품이나 방위를 바꾸는 것으로 인생이 극적으로 달라진다고 보는 것은 과장입니다. 다만 생활의 작은 선택을 통해 스스로를 정돈하는 의식으로 삼는 데는 충분한 의미가 있습니다. 사주는 결정론이 아니라 <b>자기 이해의 언어</b>로 쓰는 것이 가장 유용합니다.</p>
+
+      <div class="box sum">
+        <h3>핵심 요약</h3>
+        <ul>
+          <li>음양은 우열이 아니라 성질의 구분이고, 십성을 나누는 결정적 기준이 됩니다.</li>
+          <li>상생은 목→화→토→금→수→목, 상극은 목→토→수→화→금→목 순으로 돕니다.</li>
+          <li>상극은 나쁜 관계가 아니라 없으면 안 되는 제어 장치입니다.</li>
+          <li>오행은 개수보다 계절의 힘과 관계로 읽어야 정확합니다.</li>
+        </ul>
+      </div>
+
+    </article>
+      <nav class="rel" aria-label="함께 읽으면 좋은 글"><p class="t">함께 읽으면 좋은 글</p><ul><li><a href="01-2027-jeongmi-year.html">2027년 정미년(丁未年) — 병오에서 정미로 이어지는 흐름과 한 해 운세 보는 법</a></li><li><a href="02-four-pillars.html">사주팔자 4기둥 — 년주·월주·일주·시주가 뜻하는 인생 시기별 의미</a></li><li><a href="04-ten-day-masters.html">내 사주의 중심 '일간(日干)' — 10천간별 성향과 강점</a></li></ul></nav>
+      <div class="cta">
+        <h3>내 사주로 직접 확인해 보세요</h3>
+        <p>이름과 생년월일만 넣으면 만세력으로 사주 원국과 오행의 균형을<br>무료로 정리해 드립니다. 회원가입도, 앱 설치도 필요 없습니다.</p>
+        <a class="btn" href="../index.html">무료 사주 계산기 열기</a>
+        <a class="btn ghost" href="index.html">가이드 목록으로</a>
+      </div>
+  </main>
+  <footer class="foot">
+    <nav class="fnav" aria-label="하단 메뉴">
+      <a href="../index.html">무료 사주 계산기</a>
+      <a href="../guides/index.html">사주 가이드</a>
+      <a href="../about.html">사이트 소개</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+      <a href="../contact.html">문의</a>
+    </nav>
+    <div class="biz">
+      이루다001 사주 연구소 · 대표 이루다001 · jeongjuhwa80@gmail.com<br>
+      생년월일과 출생 시간은 서버로 전송되지 않고 이용자 브라우저 안에서만 계산됩니다.<br>
+      본 사이트의 풀이는 전통 만세력의 천간·지지·오행 계산을 바탕으로 한 참고용 교양 콘텐츠이며,<br>
+      의학적 진단이나 투자 판단의 근거로 사용할 수 없습니다.
+    </div>
+    <div style="margin-top:10px;color:#5f5749">© 2026 이루다001 사주 연구소</div>
+  </footer>
+</div>
+</body>
+</html>

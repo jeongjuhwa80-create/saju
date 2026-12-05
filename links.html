@@ -150,6 +150,10 @@
     color:var(--muted);font:inherit;font-size:12px;padding:9px 16px;border-radius:10px;cursor:pointer;
   }
   .foot .share:active{background:rgba(217,180,91,.08);}
+  .foot-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:5px 13px;margin:0 0 12px;}
+  .foot-nav a{color:#a2988a;font-size:11.5px;text-decoration:none;}
+  .foot-nav a:active{color:var(--gold-2);}
+  @media (hover:hover){ .foot-nav a:hover{color:var(--gold-2);text-decoration:underline;} }
 
   .toast{
     position:fixed;left:50%;bottom:26px;transform:translate(-50%,14px);
@@ -246,6 +250,13 @@
   <!-- ================= 하단 ================= -->
   <footer class="foot">
     <div class="line"></div>
+    <nav class="foot-nav" aria-label="하단 메뉴">
+      <a href="index.html">무료 사주 계산기</a>
+      <a href="guides/index.html">사주 가이드 10선</a>
+      <a href="about.html">소개</a>
+      <a href="privacy.html">개인정보처리방침</a>
+      <a href="contact.html">문의</a>
+    </nav>
     사주 풀이는 참고용 콘텐츠이며,<br>
     의학적 진단이나 투자 판단의 근거로 사용할 수 없습니다.<br>
     쇼핑 링크에는 제휴 수수료가 포함될 수 있습니다.

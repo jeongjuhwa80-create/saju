@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e0c0a">
+<title>사주에서 재물운이 작동하는 원리 — 정재·편재와 관리 팁 | 이루다001 사주 연구소</title>
+<meta name="description" content="재성이 만들어지는 원리와 정재·편재의 차이, 식상생재와 비겁의 관계, 재물운을 현실적으로 관리하는 방법을 정리했습니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://jeongjuhwa80-create.github.io/saju/guides/07-wealth-luck">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="이루다001 사주 연구소">
+<meta property="og:title" content="사주에서 재물운이 작동하는 원리 — 정재·편재와 관리 팁 | 이루다001 사주 연구소">
+<meta property="og:description" content="재성이 만들어지는 원리와 정재·편재의 차이, 식상생재와 비겁의 관계, 재물운을 현실적으로 관리하는 방법을 정리했습니다.">
+<meta property="og:url" content="https://jeongjuhwa80-create.github.io/saju/guides/07-wealth-luck">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<style>
+  :root{
+    --bg:#0e0c0a;--gold:#d9b45b;--gold-2:#f2dba6;--gold-dim:rgba(217,180,91,.38);
+    --ink:#ede5d4;--muted:#a2988a;--line:rgba(217,180,91,.22);--card:rgba(255,255,255,.045);
+    --danger:#e0796b;--mok:#4fbf7c;--hwa:#e4573d;--to:#d8a24a;--geum:#cfd6de;--su:#5b9bf0;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:
+      radial-gradient(circle at 50% -12%, rgba(217,180,91,.20), transparent 58%),
+      radial-gradient(circle at 88% 12%, rgba(217,180,91,.07), transparent 42%),
+      repeating-linear-gradient(47deg, rgba(255,255,255,.014) 0 2px, transparent 2px 5px),
+      linear-gradient(180deg, #0e0c0a 0%, #100e0b 55%, #0b0a08 100%);
+    background-attachment:fixed;
+    color:var(--ink);
+    font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","NanumGothic",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:16px;line-height:1.8;letter-spacing:-.01em;
+    -webkit-font-smoothing:antialiased;min-height:100vh;
+  }
+  a{color:var(--gold-2);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  .wrap{max-width:780px;margin:0 auto;padding:0 18px calc(52px + env(safe-area-inset-bottom));}
+
+  /* 상단 */
+  .topbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 0 14px;border-bottom:1px solid var(--line);}
+  .brand{display:flex;align-items:center;gap:9px;font-size:15px;font-weight:800;color:#f6e6c0;letter-spacing:-.02em;}
+  .brand:hover{text-decoration:none;}
+  .brand .mark{
+    width:27px;height:27px;border-radius:8px;display:grid;place-items:center;font-size:12px;
+    color:#231a08;font-weight:800;background:linear-gradient(150deg,#f6e0ac,#d9b45b 70%);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.5);
+  }
+  .gnav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto;}
+  .gnav a{font-size:12.5px;color:var(--muted);padding:6px 10px;border-radius:999px;border:1px solid transparent;white-space:nowrap;}
+  .gnav a:hover{color:var(--gold-2);border-color:var(--gold-dim);text-decoration:none;}
+  .gnav a.on{color:#231a08;font-weight:800;background:linear-gradient(180deg,var(--gold-2),var(--gold));}
+
+  /* 제목 영역 */
+  .crumb{font-size:12px;color:#7e7565;margin:20px 0 0;line-height:1.6;}
+  .crumb a{color:#948a78;}
+  .page-head{padding:16px 0 4px;}
+  .page-head .kicker{
+    display:inline-block;font-size:11.5px;letter-spacing:.16em;color:var(--gold-2);
+    border:1px solid var(--gold-dim);border-radius:999px;padding:4px 12px;
+    background:rgba(217,180,91,.08);
+  }
+  .page-head h1{font-size:23px;line-height:1.45;margin:13px 0 8px;font-weight:800;color:#f3e3bd;letter-spacing:-.02em;}
+  .page-head .meta{font-size:12.5px;color:#7e7565;margin:0;}
+  .lead{
+    font-size:15.5px;color:#d7cdba;margin:16px 0 0;padding:14px 16px;
+    border-left:2px solid var(--gold);background:rgba(217,180,91,.05);border-radius:0 10px 10px 0;
+  }
+  .lead b{color:#f6e6c0;}
+
+  /* 본문 */
+  article h2{
+    font-size:18.5px;margin:38px 0 12px;color:var(--gold-2);font-weight:800;line-height:1.5;
+    padding-bottom:8px;border-bottom:1px solid var(--line);scroll-margin-top:14px;
+  }
+  article h3{font-size:16px;margin:24px 0 8px;color:#f0e2c2;font-weight:700;}
+  article p{margin:0 0 14px;font-size:15.5px;color:#ded5c3;}
+  article ul,article ol{margin:0 0 16px;padding-left:20px;}
+  article li{margin:0 0 7px;font-size:15px;color:#ded5c3;}
+  article li::marker{color:var(--gold);}
+  article b,article strong{color:#f6e6c0;}
+  article hr{border:0;height:1px;background:linear-gradient(90deg,transparent,rgba(217,180,91,.22),transparent);margin:30px 0;}
+
+  .tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px 0 16px;border-radius:12px;border:1px solid var(--line);}
+  table{width:100%;border-collapse:collapse;font-size:13.8px;background:rgba(255,255,255,.025);}
+  th,td{padding:9px 11px;text-align:left;border-bottom:1px solid rgba(217,180,91,.14);vertical-align:top;line-height:1.65;}
+  th{background:rgba(217,180,91,.10);color:var(--gold-2);font-weight:700;font-size:12.8px;white-space:nowrap;}
+  td{color:#d9d0be;}
+  tr:last-child td{border-bottom:0;}
+  td em{font-style:normal;color:#a2988a;font-size:12.5px;}
+  .tcap{font-size:11.5px;color:#7e7565;margin:-8px 0 18px;line-height:1.6;}
+
+  .box{
+    border:1px solid var(--line);border-radius:14px;padding:15px 16px 4px;margin:18px 0;
+    background:linear-gradient(160deg, rgba(255,255,255,.055), rgba(255,255,255,.018));
+  }
+  .box h3{margin:0 0 8px;font-size:14.5px;color:var(--gold-2);}
+  .box p{font-size:14.5px;margin:0 0 11px;}
+  .box ul{margin:0 0 12px;padding-left:18px;}
+  .box li{font-size:14.3px;}
+  .box.sum{background:linear-gradient(180deg, rgba(217,180,91,.11), rgba(217,180,91,.03));border-color:rgba(217,180,91,.34);}
+  .box.warn{border-color:rgba(224,121,107,.38);background:rgba(224,121,107,.05);}
+  .box.warn h3{color:#f0b6aa;}
+
+  /* 목차 */
+  .toc{margin:20px 0 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.03);}
+  .toc .t{font-size:12px;letter-spacing:.12em;color:var(--gold);margin:0 0 8px;font-weight:700;}
+  .toc ol{margin:0;padding-left:18px;}
+  .toc li{margin:0 0 4px;font-size:13.8px;}
+  .toc a{color:#cdc4b2;}
+  .toc a:hover{color:var(--gold-2);}
+
+  /* 관련 글 / CTA */
+  .rel{margin:34px 0 0;}
+  .rel .t{font-size:12px;letter-spacing:.12em;color:var(--gold);margin:0 0 4px;font-weight:700;}
+  .rel ul{list-style:none;padding:0;margin:0;}
+  .rel li{border-bottom:1px dashed rgba(217,180,91,.18);}
+  .rel li:last-child{border-bottom:0;}
+  .rel a{display:block;padding:11px 2px;font-size:14.3px;color:#e6dcc8;line-height:1.55;}
+  .rel a:hover{color:var(--gold-2);text-decoration:none;}
+
+  .cta{
+    margin:26px 0 0;padding:18px 16px;border:1px solid rgba(217,180,91,.34);border-radius:16px;
+    background:linear-gradient(180deg, rgba(217,180,91,.10), rgba(0,0,0,.25));text-align:center;
+  }
+  .cta h3{margin:0 0 6px;font-size:14.5px;color:#fff6e2;}
+  .cta p{margin:0 0 13px;font-size:12.8px;color:var(--muted);line-height:1.7;}
+  .btn{
+    display:inline-block;padding:12px 20px;border-radius:12px;font-size:13.5px;font-weight:800;
+    color:#241a06;background:linear-gradient(180deg,#f6e0ac,#d9b45b 62%,#c49b3c);
+    box-shadow:0 12px 26px -16px rgba(217,180,91,.95), inset 0 1px 0 rgba(255,255,255,.5);line-height:1.3;
+  }
+  .btn:hover{text-decoration:none;filter:brightness(1.03);}
+  .btn.ghost{background:transparent;color:var(--gold-2);border:1px solid var(--gold-dim);box-shadow:none;font-weight:700;margin-left:4px;}
+
+  /* 가이드 목록 카드 */
+  .grid{display:grid;grid-template-columns:1fr;gap:12px;margin:22px 0 0;}
+  .gcard{
+    display:block;border:1px solid var(--line);border-radius:15px;padding:15px 16px;
+    background:linear-gradient(160deg, rgba(255,255,255,.055), rgba(255,255,255,.018));
+    color:inherit;transition:border-color .15s ease, transform .15s ease;
+  }
+  .gcard:hover{text-decoration:none;border-color:rgba(217,180,91,.5);transform:translateY(-1px);}
+  .gcard .n{font-size:11px;color:var(--gold);letter-spacing:.12em;font-weight:700;}
+  .gcard .t{display:block;font-size:15.2px;font-weight:700;color:#f6e6c0;margin:5px 0 6px;line-height:1.45;}
+  .gcard .d{font-size:12.8px;color:var(--muted);line-height:1.65;}
+
+  /* 하단 */
+  .foot{margin-top:44px;padding-top:20px;border-top:1px solid var(--line);font-size:12px;color:#6d6455;line-height:1.95;text-align:center;}
+  .fnav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;margin-bottom:12px;}
+  .fnav a{color:#a2988a;font-size:12.5px;}
+  .fnav a:hover{color:var(--gold-2);}
+  .foot .biz{color:#6d6455;font-size:11.5px;}
+
+  @media (min-width:700px){ .grid{grid-template-columns:1fr 1fr;} }
+  @media (max-width:560px){
+    body{font-size:15px;line-height:1.78;}
+    .wrap{padding:0 14px calc(44px + env(safe-area-inset-bottom));}
+    .topbar{padding:12px 0 10px;gap:8px;}
+    .gnav{margin-left:0;width:100%;gap:2px;}
+    .gnav a{padding:5px 8px;font-size:12px;}
+    .page-head h1{font-size:21px;}
+    .page-head{padding:12px 0 2px;}
+    article h2{font-size:17.5px;margin-top:30px;}
+    article p{font-size:15px;}
+    article li{font-size:14.5px;}
+    .lead{font-size:14.5px;padding:12px 14px;}
+    th,td{padding:8px 9px;font-size:13px;}
+    table{font-size:13px;}
+    .btn{padding:11px 16px;}
+    .btn.ghost{margin-left:0;margin-top:8px;}
+  }
+  @media (prefers-reduced-motion:reduce){ *{transition:none !important;} }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "사주에서 재물운이 작동하는 원리 — 정재·편재와 관리 팁", "description": "재성이 만들어지는 원리와 정재·편재의 차이, 식상생재와 비겁의 관계, 재물운을 현실적으로 관리하는 방법을 정리했습니다.", "inLanguage": "ko", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "author": {"@type": "Organization", "name": "이루다001 사주 연구소"}, "publisher": {"@type": "Organization", "name": "이루다001 사주 연구소"}, "mainEntityOfPage": "https://jeongjuhwa80-create.github.io/saju/guides/07-wealth-luck"}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="../index.html"><span class="mark">丁</span>이루다001 사주 연구소</a>
+    <nav class="gnav" aria-label="주요 메뉴">
+      <a href="../index.html">무료 사주 계산기</a>
+      <a href="../guides/index.html" class="on">사주 가이드 10선</a>
+      <a href="../about.html">소개</a>
+      <a href="../contact.html">문의</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumb" aria-label="위치"><a href="../index.html">홈</a> › <a href="index.html">사주 가이드</a> › 재물운</nav>
+    <div class="page-head">
+      <span class="kicker">SAJU GUIDE 07</span>
+      <h1>사주에서 재물운이 작동하는 원리 — 정재·편재와 관리 팁</h1>
+      <p class="meta">이루다001 사주 연구소 · 읽는 시간 약 7분 · 2026년 12월 5일</p>
+    </div>
+    <p class="lead">재물운은 '돈이 들어오는 시기'만을 말하지 않습니다. <b>돈이 들어오는 방식과 새는 자리</b>를 함께 봅니다. 재성(財星)의 구조를 이해하면 같은 수입이라도 왜 어떤 사람은 쌓이고 어떤 사람은 흩어지는지가 보입니다.</p>
+      <nav class="toc" aria-label="목차"><p class="t">이 글의 목차</p><ol><li><a href="#what">재성(財星)은 돈 그 자체가 아니다</a></li><li><a href="#jeong-pyeon">정재와 편재 — 두 가지 재물</a></li><li><a href="#siksang-saengjae">식상생재(食傷生財) — 만들어 낸 것이 돈이 되는 구조</a></li><li><a href="#bigyeop">비겁과 재성 — 새는 자리를 막는 법</a></li><li><a href="#balance">재성이 많을 때와 적을 때</a></li><li><a href="#tips">재물운을 현실적으로 관리하는 다섯 가지</a></li></ol></nav>
+    <article>
+      <h2 id="what">재성(財星)은 돈 그 자체가 아니다</h2>
+      <p>사주에서 재물을 보는 별은 <b>재성(財星)</b>입니다. 재성은 일간이 극하는 오행입니다. 내가 다스리고 내 것으로 만들 수 있는 대상이라는 뜻이지, 통장 잔고를 직접 가리키는 값은 아닙니다. 그래서 재성이 강한데도 돈이 모이지 않는 사람이 있고, 재성이 약한데도 생활이 넉넉한 사람이 있습니다.</p>
+      <p>재성이 뜻하는 것은 크게 세 가지입니다. 첫째, <b>현실을 다루는 감각</b>입니다. 숫자와 조건을 확인하고 결과를 계산하는 힘입니다. 둘째, <b>성과를 남기는 방식</b>입니다. 일한 것을 결과로 바꾸는 능력입니다. 셋째, <b>내가 책임지는 대상</b>입니다. 전통적으로 남성 사주에서는 배우자를, 현대적으로는 가족·사업·조직처럼 내가 돌보는 대상을 뜻하기도 합니다.</p>
+
+      <h2 id="jeong-pyeon">정재와 편재 — 두 가지 재물</h2>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>구분</th><th>정재(正財)</th><th>편재(偏財)</th></tr></thead>
+          <tbody>
+            <tr><td>음양</td><td>일간과 다름</td><td>일간과 같음</td></tr>
+            <tr><td>성질</td><td>고정·안정·꾸준함</td><td>유동·활동·변동</td></tr>
+            <tr><td>재물의 형태</td><td>월급, 임대료, 예금 이자</td><td>사업 수익, 투자, 부수입</td></tr>
+            <tr><td>강점</td><td>관리, 신용, 저축</td><td>기회 포착, 판 키우기</td></tr>
+            <tr><td>주의</td><td>지나친 보수성, 기회 상실</td><td>변동성, 과한 지출</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tcap">표 1. 정재와 편재의 차이. 어느 쪽이 더 낫다는 뜻이 아니라 재물이 들어오는 통로가 다르다는 뜻입니다.</p>
+      <p>정재가 강한 사람은 정해진 수입을 안정적으로 관리하는 데 능합니다. 반대로 편재가 강한 사람은 여러 통로를 동시에 여는 쪽에 적성이 있습니다. 문제는 이 둘을 착각하는 데서 생깁니다. 정재형인데 편재형처럼 큰 베팅을 반복하면 관리 능력이 발휘될 자리가 없고, 편재형인데 정재형처럼 고정 수입만 붙들면 답답함이 쌓입니다.</p>
+      <p>두 재성이 함께 있는 경우도 흔합니다. 이때는 <b>생활비는 정재로, 여윳돈은 편재로</b> 나누는 식의 역할 분담이 잘 맞습니다. 한 통장에서 두 성질을 동시에 운용하려 하면 어느 쪽도 제대로 되지 않습니다.</p>
+
+      <h2 id="siksang-saengjae">식상생재(食傷生財) — 만들어 낸 것이 돈이 되는 구조</h2>
+      <p>재물운을 볼 때 가장 중요하게 보는 연결이 <b>식상생재</b>입니다. 식상(내가 생하는 힘)이 재성(내가 극하는 힘)을 살리는 구조로, 쉽게 말해 <b>내가 무언가를 만들어 내면 그것이 돈이 되는</b> 흐름입니다.</p>
+      <p>기술, 콘텐츠, 서비스, 제품처럼 결과물이 남는 일을 하는 사람에게 이 구조가 있으면 수익이 오래갑니다. 반대로 재성은 있는데 식상이 약하면 돈이 들어올 통로는 있으나 스스로 만들어 내는 힘이 부족해, 남이 만들어 준 기회에 의존하게 됩니다. 이때는 새 일을 벌이기보다 <b>지금 가진 기술을 상품의 형태로 정리하는</b> 쪽이 효과적입니다.</p>
+
+      <h2 id="bigyeop">비겁과 재성 — 새는 자리를 막는 법</h2>
+      <p>재물이 들어와도 지키지 못하는 구조가 있습니다. 비겁(나와 같은 오행)이 재성을 지나치게 누르는 경우입니다. 전통적으로 <b>겁재탈재(劫財奪財)</b>라고 부르는 구조로, 동업·보증·지인과의 금전 거래에서 손실이 생기기 쉽다고 봅니다.</p>
+      <p>이를 막는 방법은 의외로 단순합니다. 재물을 <b>혼자 관리하는 구조</b>를 만드는 것입니다. 공동 통장보다 개인 통장, 구두 약속보다 문서, 감정적 대출보다 정해진 한도가 필요합니다. 사주에서 비겁이 강하다는 것은 "돈을 잃는다"가 아니라 "돈이 새는 경로가 사람 쪽에 있다"는 뜻으로 읽는 편이 실용적입니다.</p>
+      <h3>재생관(財生官)</h3>
+      <p>재성이 관성을 살리는 구조도 있습니다. 돈이 직책·신뢰·사회적 자리로 바뀌는 흐름입니다. 사업을 하거나 조직에서 승진을 노린다면 이 연결이 도움이 됩니다. 다만 관성이 지나치게 강하면 벌어들인 것보다 책임이 커져 몸이 상할 수 있으니, 일의 양을 스스로 조절해야 합니다.</p>
+
+      <h2 id="balance">재성이 많을 때와 적을 때</h2>
+      <p>재성의 개수만으로 판단하지 않아야 하지만, 경향은 다음과 같이 정리할 수 있습니다.</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>상태</th><th>자주 나타나는 모습</th><th>보완의 방향</th></tr></thead>
+          <tbody>
+            <tr><td>재성이 지나치게 많음</td><td>일이 많고 성과도 많지만 체력이 소모됨, 돈에 대한 걱정이 끊이지 않음</td><td>일의 양을 줄이고 비겁(동료·체력)과 인성(휴식·학습)을 보강</td></tr>
+            <tr><td>재성이 적음</td><td>현실 감각이 약하거나 돈 관리에 무관심, 성과를 숫자로 남기지 않음</td><td>식상으로 결과물을 만들고, 정해진 기록 습관을 들임</td></tr>
+            <tr><td>재성이 없음</td><td>재물보다 다른 가치(배움·관계·표현)에 집중하는 삶</td><td>재성은 대운·세운에서 들어올 수 있으므로 그 시기에 집중</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tcap">표 2. 재성의 과다·부족과 보완 방향. 개수보다 계절의 힘과 일간의 강약을 함께 보아야 정확합니다.</p>
+
+      <h2 id="tips">재물운을 현실적으로 관리하는 다섯 가지</h2>
+      <p>사주 해석이 아무리 정교해도 통장을 대신 채워 주지는 않습니다. 재물운을 읽은 뒤에는 다음 다섯 가지를 실제로 해 보는 것이 좋습니다.</p>
+      <ol>
+        <li><b>수입의 성질을 구분한다.</b> 고정 수입과 변동 수입을 나눠 적습니다. 정재형은 고정 수입을, 편재형은 변동 수입의 하한선을 관리하는 것이 핵심입니다.</li>
+        <li><b>고정비를 먼저 확인한다.</b> 돈이 새는 곳은 대개 큰 지출이 아니라 매달 반복되는 작은 결제입니다.</li>
+        <li><b>비상금을 따로 둔다.</b> 재성이 강하든 약하든, 예측할 수 없는 지출은 반드시 생깁니다.</li>
+        <li><b>사람과의 금전 거래에 규칙을 둔다.</b> 비겁이 강한 구조라면 특히 중요합니다. 금액의 상한과 문서화 여부를 미리 정해 둡니다.</li>
+        <li><b>성과를 기록한다.</b> 식상은 결과물을 남기는 힘입니다. 무엇을 했고 무엇을 받았는지 적어 두면 다음 협상의 근거가 됩니다.</li>
+      </ol>
+      <div class="box warn">
+        <h3>재물운 해석에서 피해야 할 것</h3>
+        <p>"올해 편재가 들어오니 큰돈을 벌 수 있다"는 식의 단정은 투자 판단의 근거가 될 수 없습니다. 재성은 재물을 다루는 방식과 시기의 경향을 말할 뿐, 수익을 보장하지 않습니다. 투자에는 언제나 원금 손실 위험이 따르며, 판단의 책임은 본인에게 있습니다.</p>
+      </div>
+
+      <div class="box sum">
+        <h3>핵심 요약</h3>
+        <ul>
+          <li>재성은 돈 자체가 아니라 재물을 다루는 감각과 성과의 흐름입니다.</li>
+          <li>정재는 고정·안정, 편재는 유동·활동의 재물입니다.</li>
+          <li>식상생재는 만들어 낸 것이 돈이 되는 가장 건강한 구조입니다.</li>
+          <li>비겁이 강하면 새는 경로가 사람 쪽에 있으므로 규칙과 문서가 필요합니다.</li>
+        </ul>
+      </div>
+
+    </article>
+      <nav class="rel" aria-label="함께 읽으면 좋은 글"><p class="t">함께 읽으면 좋은 글</p><ul><li><a href="01-2027-jeongmi-year.html">2027년 정미년(丁未年) — 병오에서 정미로 이어지는 흐름과 한 해 운세 보는 법</a></li><li><a href="02-four-pillars.html">사주팔자 4기둥 — 년주·월주·일주·시주가 뜻하는 인생 시기별 의미</a></li><li><a href="03-yinyang-five-elements.html">음양오행 — 목·화·토·금·수의 상생과 상극을 쉽게 이해하기</a></li></ul></nav>
+      <div class="cta">
+        <h3>내 사주로 직접 확인해 보세요</h3>
+        <p>이름과 생년월일만 넣으면 만세력으로 사주 원국과 오행의 균형을<br>무료로 정리해 드립니다. 회원가입도, 앱 설치도 필요 없습니다.</p>
+        <a class="btn" href="../index.html">무료 사주 계산기 열기</a>
+        <a class="btn ghost" href="index.html">가이드 목록으로</a>
+      </div>
+  </main>
+  <footer class="foot">
+    <nav class="fnav" aria-label="하단 메뉴">
+      <a href="../index.html">무료 사주 계산기</a>
+      <a href="../guides/index.html">사주 가이드</a>
+      <a href="../about.html">사이트 소개</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+      <a href="../contact.html">문의</a>
+    </nav>
+    <div class="biz">
+      이루다001 사주 연구소 · 대표 이루다001 · jeongjuhwa80@gmail.com<br>
+      생년월일과 출생 시간은 서버로 전송되지 않고 이용자 브라우저 안에서만 계산됩니다.<br>
+      본 사이트의 풀이는 전통 만세력의 천간·지지·오행 계산을 바탕으로 한 참고용 교양 콘텐츠이며,<br>
+      의학적 진단이나 투자 판단의 근거로 사용할 수 없습니다.
+    </div>
+    <div style="margin-top:10px;color:#5f5749">© 2026 이루다001 사주 연구소</div>
+  </footer>
+</div>
+</body>
+</html>
